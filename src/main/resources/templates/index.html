@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Study Assistant</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+    <h1>📚 AI Study Assistant</h1>
+    <nav>
+        <button onclick="showSection('chat')">AI Chat</button>
+        <button onclick="showSection('notes')">Notes</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Chat Section -->
+    <section id="chat" class="active">
+        <h2>Ask Anything About Your Studies</h2>
+
+        <div class="chat-box" id="chatBox"></div>
+
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Type your question..." />
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </section>
+
+    <!-- Notes Section -->
+    <section id="notes">
+        <h2>Your Notes</h2>
+        <div class="note-form">
+            <input type="text" id="noteTitle" placeholder="Note Title" />
+            <textarea id="noteContent" placeholder="Write something..."></textarea>
+            <button onclick="saveNote()">Save Note</button>
+        </div>
+        <div id="notesList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025 StudyAssistant | Powered by ChatGPT 💡</p>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
