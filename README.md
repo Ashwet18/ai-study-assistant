@@ -2,7 +2,7 @@
 
 A modern Spring Boot application with ChatGPT integration.  
 Features:
-- AI chat using OpenAI ChatGPT
+- AI chat using Gemini API
 - Notes management (create, save, view)
 - Clean UI with chat bubbles + code block support
 - Fully REST API based frontend
@@ -10,7 +10,7 @@ Features:
 Built using:
 - Spring Boot 3
 - Java 17
-- OpenAI API
+- Gemini API
 - VS Code
 
 ## Run Project
